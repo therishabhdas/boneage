@@ -14,7 +14,8 @@ Radiology, 2019.
 
 ## Results (validation set, 1,261 images)
 
-| Model                              | MAE (months) |
-| ---------------------------------- | ------------ |
-| Baseline (median age)              | 32.80        |
-| ResNet-50 + sex, 384 px, 10 epochs | 8.39         |
+| Model                                | MAE (months) |
+| ------------------------------------ | ------------ |
+| Baseline (median age)                | 32.80        |
+| ResNet-50 + sex, 384 px, center crop | 8.39         |
+| ResNet-50 + sex, 384 px, padded      | 8.17         |
