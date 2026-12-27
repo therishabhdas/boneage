@@ -2,7 +2,7 @@
 
 Predicting a child's bone age from a hand X-ray with deep learning.
 
-**Status:** data exploration. Not for clinical use.
+**Status:** first model trained. Not for clinical use.
 
 ## Data
 
@@ -11,3 +11,10 @@ Predicting a child's bone age from a hand X-ray with deep learning.
 
 Halabi et al., "The RSNA Pediatric Bone Age Machine Learning Challenge",
 Radiology, 2019.
+
+## Results (validation set, 1,261 images)
+
+| Model                              | MAE (months)     |
+| ---------------------------------- | ---------------- |
+| Baseline (median age)              | 32.8041237113402 |
+| ResNet-50 + sex, 384 px, 10 epochs | 8.39             |
