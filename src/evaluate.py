@@ -16,11 +16,12 @@ def main():
     p.add_argument("--checkpoint", required=True)
     p.add_argument("--size", type=int, default=384)
     p.add_argument("--mode", choices=["crop", "pad"], default="pad")
+    p.add_argument("--split", default="val", choices=["val", "test"])
     a = p.parse_args()
 
     df = load_table(a.data_dir, a.splits)
     tr = df[df.split == "train"]
-    va = df[df.split == "val"].copy()
+    va = df[df.split == a.split].copy()
     mean, std = tr.boneage.mean(), tr.boneage.std()
     dl = DataLoader(Hands(va, make_transform(a.size, a.mode, False), mean, std),
                     32, num_workers=4)
