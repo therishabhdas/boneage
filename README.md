@@ -19,3 +19,4 @@ Radiology, 2019.
 | Baseline (median age)                | 32.80        |
 | ResNet-50 + sex, 384 px, center crop | 8.39         |
 | ResNet-50 + sex, 384 px, padded      | 8.17         |
+| ResNet-50 + sex, 512 px, padded      | 7.75         |
